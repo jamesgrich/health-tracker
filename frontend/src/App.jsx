@@ -47,7 +47,7 @@ export default function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <BrowserRouter>
+      <BrowserRouter basename="/running-tracker">
         <Box sx={{ display: 'flex', minHeight: '100vh', bgcolor: 'background.default' }}>
           <Navigation themeMode={themeMode} toggleMode={toggleMode} mobileOpen={mobileNavOpen} onMobileClose={() => setMobileNavOpen(false)} collapsed={navCollapsed} onToggleCollapse={toggleNavCollapse} />
           <Box component="main" sx={{
